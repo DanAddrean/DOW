@@ -1,0 +1,8 @@
+name: Side Images
+description: Adds decorative side images.
+version: 1.0
+ui:
+  javascript:
+    - ui.js
+  css:
+    - style.css
